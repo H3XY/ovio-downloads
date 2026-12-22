@@ -1,0 +1,9 @@
+name: Suggest a feature
+description: An idea for making Ovio better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Ovio to do?
+    validations: { required: true }
